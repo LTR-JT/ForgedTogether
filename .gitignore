@@ -1,0 +1,13 @@
+Build/
+__pycache__/
+*.pyc
+*.dll
+*.obj
+*.exp
+*.lib
+*.exe
+*.log
+*.dmp
+*.sav
+**/Data/
+relay.json

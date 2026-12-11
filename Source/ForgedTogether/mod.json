@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ForgedTogether",
+  "name": "Forged Together",
+  "version": "0.1.0-alpha.5",
+  "author": "LTR-JT and contributors",
+  "api": "^1.0.0",
+  "description": "Private LAN lobbies, shared sword placement and named camera presence",
+  "dependencies": {
+    "BladesongModFramework": "^0.1.29"
+  },
+  "runtime_components": {
+    "UE4SS": "*"
+  },
+  "package": {
+    "format": "bladesong-mod-1",
+    "target": "ue4ss-mods"
+  },
+  "optional_dependencies": {
+    "MultiBlade": "^0.1.0-preview.15"
+  }
+}
